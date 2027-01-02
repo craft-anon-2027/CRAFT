@@ -1,0 +1,77 @@
+# Frozen CRAFT Hyperparameters on ACCIDENT (Zero-Shot, Sim-to-Real Calibration, and Supervised LoRA)
+framework: CRAFT
+benchmark: ACCIDENT
+backbone:
+  primary: Qwen/Qwen3-VL-8B-Instruct
+  secondary_zeroshot: Qwen/Qwen2.5-VL-7B-Instruct
+  dtype: bfloat16
+  attn_implementation: sdpa
+
+c1_temporal_hierarchy:
+  pair_synchronized_clock_stamping: true
+  max_vit_patches: 32768            # M_max: bounds 3D-ViT visual tokens on 24 GB VRAM (0% OOM)
+  lens0_global_scan:
+    fps: 2.5
+    max_frames: 64
+    long_side_px: 768
+    split_horizon_sec: 32.0         # D_max: clips > 32.0s partitioned into 2 overlapping passes
+    split_overlap_sec: 4.0
+  lens1_asymmetric_context:
+    win_before_sec: 3.00            # omega_1^-
+    win_after_sec: 1.50             # omega_1^+
+    win_fps: 4.0
+    max_win_frames: 20
+    ctx_before_sec: 8.00
+    ctx_after_sec: 4.00
+    ctx_fps: 0.5
+    long_side_px: 960
+    anchor_damping_alpha1: 0.58     # bar_t1 = 0.58 * t0 + 0.42 * clip(t1, t0 +/- 2.50)
+    trust_radius_delta1_sec: 2.50
+  lens2_subsecond_contact_zoom:
+    win_before_sec: 1.25            # omega_2^-
+    win_after_sec: 1.00             # omega_2^+
+    win_fps: 8.0                    # 0.125 s frame-pair resolution
+    max_win_frames: 18
+    long_side_px: 960
+    trust_radius_delta2_sec: 1.25
+  gmm_mbr_decoder:
+    base_weights_pi: [0.15, 0.25, 0.60]
+    scale_bandwidths_s_sec: [1.00, 0.55, 0.25]
+    outlier_gate_tau_sec: [null, 2.50, 1.50]
+    decode_kernel_sigma_t_sec: 0.65
+    eval_tolerances_sigma_t_sec: [0.50, 1.00, 2.00]
+    grid_step_sec: 0.01
+
+c2_factorized_taxonomy_poe:
+  contact_window:
+    before_sec: 2.00                # eta^-
+    after_sec: 1.50                 # eta^+
+    fps: 4.0
+    long_side_px: 832
+    max_vit_patches: 10240
+  classes: [head-on, rear-end, sideswipe, single, t-bone]
+  kinematic_factors:
+    vehicles_F1: [one, two]
+    heading_F2: [same, opposite, crossing]
+    contact_F3: [front-rear, side-side, front-front, front-side]
+  poe_beta: 0.35
+  eps: 1.0e-6
+
+c3_dual_bracket_spatial_mbr:
+  frame_offsets_sec: [-0.50, 0.00, 0.35]   # (I_{t* - 0.50s}, I_{t*}, I_{t* + 0.35s})
+  long_side_px: 1280
+  agreement_gate_caps:
+    gamma_box: 0.50
+    gamma_point: 0.85
+  spatial_sigma_s:
+    zero_shot: 0.20
+    sim2real_carla_calibrated: 0.40        # calibrated on 250 CARLA clips (zero real labels)
+    supervised_lora: 0.45
+
+splits:
+  all_zeroshot: configs/splits/all2027.txt
+  iid_train: configs/splits/iid_train507.txt
+  iid_test: configs/splits/iid1520.txt
+  ood_train: configs/splits/ood_train454.txt
+  ood_test: configs/splits/ood1573.txt
+  ood_clean: configs/splits/ood_clean1304.txt

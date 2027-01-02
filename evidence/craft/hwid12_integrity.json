@@ -1,0 +1,8 @@
+{
+  "present_files": 2780,
+  "valid_decodable": 2780,
+  "corrupted_missing_moov": 0,
+  "corrupted_clips": [],
+  "train_valid": 1948,
+  "test_valid": 832
+}

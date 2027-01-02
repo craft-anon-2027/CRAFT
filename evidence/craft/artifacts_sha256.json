@@ -1,0 +1,358 @@
+{
+  "runs/craft/zs/diag_conv3d_89clips.jsonl": {
+    "bytes": 276765,
+    "sha256": "21aa35b87caf0ecd4b38efc8a606b2ba46877f41ca4a223ff1649575179d5883"
+  },
+  "runs/craft/zs/qwen25_7b_all2027.jsonl": {
+    "bytes": 3633110,
+    "sha256": "c80976dd65aa16ee861abd0d69f813e46f97d8d3bf1807bb4e8218a74d19a4dc"
+  },
+  "runs/craft/zs/qwen25_7b_all2027.s1.jsonl": {
+    "bytes": 73056,
+    "sha256": "16cf766c7864eb35abfe360eba15ba0300139b617a6cb1d4cc2360d86fbeac17"
+  },
+  "runs/craft/zs/qwen3_8b_dev507.jsonl": {
+    "bytes": 802821,
+    "sha256": "2381761b404a15bf37a742785cf686f7c76ac7ffb9814a339cfa4cb631f24b77"
+  },
+  "runs/craft/zs/qwen3_8b_iid1520.jsonl": {
+    "bytes": 1742489,
+    "sha256": "851862ba57003d60fd590cb63f5fbcf323c6c2ce81f4f640be914f316d9a9677"
+  },
+  "runs/craft/zs/qwen3_8b_iid1520_wc.s0.jsonl": {
+    "bytes": 1154025,
+    "sha256": "3d7f1eb86177b3e5d00e5c070cc88123c8ecc6c8e2c8170e25832ea3bcfe2563"
+  },
+  "runs/craft/zs/qwen3_8b_synth250.jsonl": {
+    "bytes": 392494,
+    "sha256": "3fca77b69d6d0bf0ab66a9f16400a3d92cadff5eea9392874de6ed0961029317"
+  },
+  "runs/craft/lora/adapter_iid_drop_c1.pt": {
+    "bytes": 174762487,
+    "sha256": "1b449556a61fbd8fec867fcd1746917761b70910fc9213ea1aca4dfc221e63ef"
+  },
+  "runs/craft/lora/adapter_iid_drop_c2.pt": {
+    "bytes": 174762487,
+    "sha256": "aa3d09e7a721334f37ee85588d995bd738a01366b2d8a5794efc9fb60714a0b9"
+  },
+  "runs/craft/lora/adapter_iid_drop_c3.pt": {
+    "bytes": 174762487,
+    "sha256": "c829135cc3e9dcbe3aac7fabb803fa32b4ffb7562b1308ee93dad027c6406c6c"
+  },
+  "runs/craft/lora/adapter_iid_frac_0.10.pt": {
+    "bytes": 174763507,
+    "sha256": "bc5c3c007c482e72c5a7f657c562d200f133b7dfb7fc01899c566f7c258f1524"
+  },
+  "runs/craft/lora/adapter_iid_frac_0.25.pt": {
+    "bytes": 174763507,
+    "sha256": "13b2cac1c9ae2d31ad882a78435e2e67b216065a3caa7cf2fca6adaaa8175775"
+  },
+  "runs/craft/lora/adapter_iid_frac_0.50.pt": {
+    "bytes": 174763507,
+    "sha256": "39710d58fdb0340fa147142963fea1d3fdbcea7e374c7dd4315827fa6af18e12"
+  },
+  "runs/craft/lora/adapter_iid_s0.pt": {
+    "bytes": 174789697,
+    "sha256": "3b0bae46474d6c853591e9919bb6b2e8859b2a220aa7990bb6868c0731176aa3"
+  },
+  "runs/craft/lora/adapter_iid_s1.pt": {
+    "bytes": 174759937,
+    "sha256": "df67e790d7d2814d5b8f831df480f32634757aa6315767d87b189ce05a59adca"
+  },
+  "runs/craft/lora/adapter_iid_s2.pt": {
+    "bytes": 174759937,
+    "sha256": "21e1b9db2accf6e6b33aca1839353829a2bc4fc63a57ba764edcb70d7f275964"
+  },
+  "runs/craft/lora/adapter_ood_s0.pt": {
+    "bytes": 174759937,
+    "sha256": "b73d70e41749b6f3c7aecd388260d051ed41eca566c8018fb3970dee23866175"
+  },
+  "runs/craft/lora/adapter_ood_s1.pt": {
+    "bytes": 174759937,
+    "sha256": "b056cbef15a86e32223f3bf2be6efc0580bce44ba65f827d4d53ca8904612a57"
+  },
+  "runs/craft/lora/adapter_ood_s2.pt": {
+    "bytes": 174759937,
+    "sha256": "796d58e556765d41bde8b717e92813637b745a2a622f700f5b6ed0bc9d7f0a05"
+  },
+  "runs/craft/lora/adapter_iid_drop_c1.log.jsonl": {
+    "bytes": 16441,
+    "sha256": "69cea4155c5704e3c627aca8a6761b1dae56550cdfe7977ddc4df58ea38236f4"
+  },
+  "runs/craft/lora/adapter_iid_drop_c2.log.jsonl": {
+    "bytes": 15821,
+    "sha256": "3eee3c8e2fba04645056c09b2b795fed95ba233252048a7d1e2e28e22209a685"
+  },
+  "runs/craft/lora/adapter_iid_drop_c3.log.jsonl": {
+    "bytes": 16071,
+    "sha256": "5e479f8214af5e60dc94712f922b390c7f711a2d5055ddfb23cc70b9f3c47d3e"
+  },
+  "runs/craft/lora/adapter_iid_frac_0.10.log.jsonl": {
+    "bytes": 1816,
+    "sha256": "d5b91de79e40ef677bfd47da6a878085579505d4320396b04c021d64b5ee88fd"
+  },
+  "runs/craft/lora/adapter_iid_frac_0.25.log.jsonl": {
+    "bytes": 4322,
+    "sha256": "044613fdabf1ec3cfd5aa73fbb34002425a87995616bbdb34d6271a54082b663"
+  },
+  "runs/craft/lora/adapter_iid_frac_0.50.log.jsonl": {
+    "bytes": 8551,
+    "sha256": "d31738272888451cbcfe123f000900489bc1ab0c6023b964d2d2577424af66a2"
+  },
+  "runs/craft/lora/adapter_iid_s0.log.jsonl": {
+    "bytes": 17373,
+    "sha256": "57de9a78425bfca9cf939ba75831c7a76d4cc89cf62863202c54734088b530da"
+  },
+  "runs/craft/lora/adapter_iid_s1.log.jsonl": {
+    "bytes": 17230,
+    "sha256": "a280b3141b97ce866b723945a61c452ffd9e9679f644af7ca647993abc99b1dd"
+  },
+  "runs/craft/lora/adapter_iid_s2.log.jsonl": {
+    "bytes": 17953,
+    "sha256": "a4c596b7612327a5b870cb26def6bbe57ab8e6a9ffef8ac03dad775422106588"
+  },
+  "runs/craft/lora/adapter_ood_s0.log.jsonl": {
+    "bytes": 15304,
+    "sha256": "5b0643a6f3063ff9e834975debc9995691f324cd766e71f14d7ae7688ee48f00"
+  },
+  "runs/craft/lora/adapter_ood_s1.log.jsonl": {
+    "bytes": 15309,
+    "sha256": "365b2c2e4d250d74727827737aed62d3ed45b28ac3cc1b87724ea65e941e7fe1"
+  },
+  "runs/craft/lora/adapter_ood_s2.log.jsonl": {
+    "bytes": 15951,
+    "sha256": "add54ebbc3c8cf8089fa5f8e72c28b6cfbcd6dea9371f00177f897f9095930cb"
+  },
+  "runs/craft/lora/iid_drop_c1.jsonl": {
+    "bytes": 2374192,
+    "sha256": "7a745f7f9e1f0b9ac1c6544bcd410eab557470a94e0d14b973264df939fb2a10"
+  },
+  "runs/craft/lora/iid_drop_c2.jsonl": {
+    "bytes": 2362368,
+    "sha256": "bb4b14e70c2272551b3fe7d3b8138d27ad4ec067504c195ff5437440acef0165"
+  },
+  "runs/craft/lora/iid_drop_c3.jsonl": {
+    "bytes": 2362251,
+    "sha256": "3df09d6824cf99ff75ec1e19c60f8c51102502b07212fff044e130664bd46bfb"
+  },
+  "runs/craft/lora/iid_frac_0.10.jsonl": {
+    "bytes": 2355189,
+    "sha256": "d9ed19d844faa561dfc7b6dfe9ea4aa59ac33be2c540ed736f33ca7c61e7d64d"
+  },
+  "runs/craft/lora/iid_frac_0.25.s0.jsonl": {
+    "bytes": 1179242,
+    "sha256": "dc870bf38717734f9cec9f9664882182c51efe397db680262f2a1220e9f50420"
+  },
+  "runs/craft/lora/iid_frac_0.25.s1.jsonl": {
+    "bytes": 643711,
+    "sha256": "a94c871b7fe29d4b88a5c9cb1af55f0a01895399e7fdc46eed39d42f5c378383"
+  },
+  "runs/craft/lora/iid_frac_0.25.s2.jsonl": {
+    "bytes": 552419,
+    "sha256": "328540cfed7469b1c3a8341dbee7463f2ce4a9aa87f5414eac405f9e59c753b5"
+  },
+  "runs/craft/lora/iid_frac_0.25.s3.jsonl": {
+    "bytes": 150247,
+    "sha256": "479c9d56e7acb197329ce9f7dc7a8380c3d1b2b82f649cf22a54803cef7ad15e"
+  },
+  "runs/craft/lora/iid_frac_0.50.jsonl": {
+    "bytes": 2358038,
+    "sha256": "5a497f7cc977db708e7b9ae96e9a6446e85b9249fd331def95db042ad67a7236"
+  },
+  "runs/craft/lora/iid_s0.jsonl": {
+    "bytes": 2368267,
+    "sha256": "437772ec4360c89d7c2044bf0b24e403a27a078b6510ffb6cac86ea24bed2711"
+  },
+  "runs/craft/lora/iid_s1.jsonl": {
+    "bytes": 2361622,
+    "sha256": "36c19cb07e426aafb0c35daa22da8933dd89ef58b4eee80b3e3c7dd7bab32146"
+  },
+  "runs/craft/lora/iid_s2.jsonl": {
+    "bytes": 2367868,
+    "sha256": "79349370dde0daac386a18b8b500941ec64a8ed995eefaa4b94594715e72ff22"
+  },
+  "runs/craft/lora/ood_s0.jsonl": {
+    "bytes": 2451969,
+    "sha256": "7aaa60499f6764fa3c12a9a0aa772b21296b2d3f6fc80457675bb889d9130920"
+  },
+  "runs/craft/lora/ood_s1.jsonl": {
+    "bytes": 2450158,
+    "sha256": "75b37f59fc892d9651765093a91da577a4a4b3aa063acf11ad29816f0684c403"
+  },
+  "runs/craft/lora/ood_s2.jsonl": {
+    "bytes": 2452318,
+    "sha256": "bdb54c328e80cf59eb0e06e5b15d17be8a9e40b3e3cd322a8609842ae7cc039a"
+  },
+  "runs/craft/hwid/adapter_craft_s0.pt": {
+    "bytes": 174760893,
+    "sha256": "f0db6ec3fe25c7bab60fe534880a3e8028fcdf2165a817b48d1178a58920ecc0"
+  },
+  "runs/craft/hwid/adapter_craft_s1.pt": {
+    "bytes": 174760893,
+    "sha256": "bf25726fb18ad054e623a02e8e5ea8e563bed4d6cf6225cbc796e98314b08103"
+  },
+  "runs/craft/hwid/adapter_craft_s2.pt": {
+    "bytes": 174760893,
+    "sha256": "a93fe0b73cd1ac2fabf72fff90654afedd1a50ea0d4bd2ad68a83dfb3ac94d83"
+  },
+  "runs/craft/hwid/adapter_names_s0.pt": {
+    "bytes": 174760893,
+    "sha256": "a0db8ea0bf785bce65563cc293bc72ce4016eae3afff5decf819e82a5d939770"
+  },
+  "runs/craft/hwid/clip16_seq_cache.pt": {
+    "bytes": 91983413,
+    "sha256": "46b2391e0588a09a1d0f9db8e84ad4892ac5de62be9bff6776116b90293f02af"
+  },
+  "runs/craft/hwid/adapter_craft_s0.log.jsonl": {
+    "bytes": 5652,
+    "sha256": "d4a99eb0abdd010e674fe97dfd732b85cbfc300d2b094adea2107775101d2720"
+  },
+  "runs/craft/hwid/adapter_craft_s1.log.jsonl": {
+    "bytes": 5648,
+    "sha256": "55cf64ff05340ade6452ba64c1af47166fe1eee5c3c01d34a63aa53a7aac7e97"
+  },
+  "runs/craft/hwid/adapter_craft_s2.log.jsonl": {
+    "bytes": 5650,
+    "sha256": "cdff2d88b4ba8504e5482ff4e3c5e337816fd8810af5ef056e0a6ceabdae2aff"
+  },
+  "runs/craft/hwid/adapter_names_s0.log.jsonl": {
+    "bytes": 5646,
+    "sha256": "55bd35be3e4735eea4187750f10b7401a5a67e844ab32ec4112c5d29c026cb60"
+  },
+  "runs/craft/hwid/ext_clip_lp_s0.jsonl": {
+    "bytes": 112656,
+    "sha256": "f716f582425f33eee6bc93b5d4a7cb15f6de4e48e9d0ddc475551ec13b926770"
+  },
+  "runs/craft/hwid/ext_clip_lp_s1.jsonl": {
+    "bytes": 113383,
+    "sha256": "269760d5b3642db486d8ac3fad9905750e506587107ef8cd31e73abe913d0b35"
+  },
+  "runs/craft/hwid/ext_clip_lp_s2.jsonl": {
+    "bytes": 114088,
+    "sha256": "6e456710641fa4ee2e01a933f411752f83deba6baf80cca883adad958f6cba7a"
+  },
+  "runs/craft/hwid/ext_clip_zs.jsonl": {
+    "bytes": 455785,
+    "sha256": "f385a637eae29d660f22b5dd15310375644e15fa4924045ee8c78866f53081d7"
+  },
+  "runs/craft/hwid/ext_temp_clip_s0.jsonl": {
+    "bytes": 113474,
+    "sha256": "122b129db1d484d70b282718bd5cf747a3bb7c909d06db7343afaf063febac67"
+  },
+  "runs/craft/hwid/ext_temp_clip_s1.jsonl": {
+    "bytes": 114294,
+    "sha256": "c56a6a6b462071b4480ca320d5f8f77386c1f5e9e1bc8bbfe8135460a9889355"
+  },
+  "runs/craft/hwid/ext_temp_clip_s2.jsonl": {
+    "bytes": 114668,
+    "sha256": "dea290bb0fad8e77999299eb8e4bb4d74e240d09f0b7d8db1d2f43963d64ce74"
+  },
+  "runs/craft/hwid/ext_videomae_s0.jsonl": {
+    "bytes": 133091,
+    "sha256": "8fac2510e9213c9d1a8a776ca8d92f94ff0ccbc314fa814bc32f1f33134b83da"
+  },
+  "runs/craft/hwid/ext_videomae_s1.jsonl": {
+    "bytes": 132490,
+    "sha256": "8750a4c5d7772b4b318ecf383aeda69dda4631f416b077c6ae144be4ac8ccb51"
+  },
+  "runs/craft/hwid/ext_videomae_s2.jsonl": {
+    "bytes": 133161,
+    "sha256": "56da501d52709fb3a0f580485314526ed05f4111434281d9d9861078bb651723"
+  },
+  "runs/craft/hwid/ext_xclip_zs.jsonl": {
+    "bytes": 455868,
+    "sha256": "4e40fc2cbe21babd62a6ecef665002218ae1f7f462c329165ab828a5ced15820"
+  },
+  "runs/craft/hwid/lora_craft_s0_test.jsonl": {
+    "bytes": 818762,
+    "sha256": "2f8380a0beb50581b3646f3cbe26097bae1ec972b379b0e92bcfc15e279dcba7"
+  },
+  "runs/craft/hwid/lora_craft_s1_test.jsonl": {
+    "bytes": 816287,
+    "sha256": "66eb50624dcd5f26991939fd09f49f87aa27c26d32bedd4126e610675075fe0d"
+  },
+  "runs/craft/hwid/lora_craft_s2_test.jsonl": {
+    "bytes": 732762,
+    "sha256": "d1604db72f4b2b9605b38c744d5126ff3b7620f0f16d9edf4b986c88c909495b"
+  },
+  "runs/craft/hwid/lora_names_s0_test.jsonl": {
+    "bytes": 268767,
+    "sha256": "d31b57737dbcb15f4889a9f388d89f679c2961bf6440cf8bab42df849034305d"
+  },
+  "runs/craft/hwid/qwen25_7b_craft_test.jsonl": {
+    "bytes": 615380,
+    "sha256": "cfb212266b562bffdd8607ea8987dbee54353411ef11b33794e285d4ef1c8316"
+  },
+  "runs/craft/hwid/qwen25_7b_names_test.jsonl": {
+    "bytes": 285218,
+    "sha256": "f23e45d4a0148477928f61d114d10226ec04f008c37b6f0c471766e1bd7b2c9c"
+  },
+  "runs/craft/hwid/qwen3_8b_craft_all.jsonl": {
+    "bytes": 1409250,
+    "sha256": "558ccc0bd7325b79339b239d424a51edf5c2f93b7bbbcfe39cccad230dae1890"
+  },
+  "runs/craft/hwid/qwen3_8b_names_all.jsonl": {
+    "bytes": 644331,
+    "sha256": "fc28158ff1c84211023e1d01b96c615ebceb7339e5484fd4f87f77034bb10290"
+  },
+  "runs/craft/hwid/xtransfer_accident_to_hwid_test.jsonl": {
+    "bytes": 614809,
+    "sha256": "9c4fd698983c03651b3796c861046f7d788d4adea2cb6cdd5308aeaa0e5372ab"
+  },
+  "evidence/craft/all2027_zs_results.json": {
+    "bytes": 15022,
+    "sha256": "74e973da3b9cbeb04bf2b4a845c13d4f91e19ae939c343df120cdb6471888e71"
+  },
+  "evidence/craft/dev507_zs_check.json": {
+    "bytes": 14847,
+    "sha256": "9e3a057fabb8396edfa355ed6f94eef65e84f7ce7658e8285633a9bcdac50cd7"
+  },
+  "evidence/craft/hwid12_integrity.json": {
+    "bytes": 155,
+    "sha256": "4d2bf79bb762080e9891872de1b998fec563835218f5be5b18232f7df40380aa"
+  },
+  "evidence/craft/iid1520_lora_s0.json": {
+    "bytes": 913,
+    "sha256": "26b47af4371bdb3919e22484188a6738d4ec0257ce2ffe2f80553fea77980848"
+  },
+  "evidence/craft/iid1520_lora_s1.json": {
+    "bytes": 887,
+    "sha256": "3230e15de1653118afcbefaea10b207ad80d1c9ffe5c89d50a5ef00de7bf504f"
+  },
+  "evidence/craft/iid1520_lora_s2.json": {
+    "bytes": 913,
+    "sha256": "4ce880325e3b3d5027a25abf3bcb9c6235b3f7179da244e7784f9ac2f2fc940d"
+  },
+  "evidence/craft/iid1520_zs_results.json": {
+    "bytes": 14840,
+    "sha256": "922c46ed8474ac70b485724841746e9d8a873142291e4e2c9fca9935d098c95d"
+  },
+  "evidence/craft/master_results.json": {
+    "bytes": 161640,
+    "sha256": "1ce3f484202c176bb53e465231dcb96cc28204684601961eda214e41ca19eb7c"
+  },
+  "evidence/craft/ood1573_lora_s0.json": {
+    "bytes": 927,
+    "sha256": "516bfd46c3d5010ad03b629e41ad369b5b143d77b527db94d8f53834250f58e2"
+  },
+  "evidence/craft/ood1573_lora_s1.json": {
+    "bytes": 930,
+    "sha256": "6573bb7962fedf3d3224c3960504623fbf277abdcd890be740f0251e014c2761"
+  },
+  "evidence/craft/ood1573_lora_s2.json": {
+    "bytes": 908,
+    "sha256": "f04e94c73a445f71211310cf7274b77df21665d1ba7ad464e063d1db979b495c"
+  },
+  "evidence/craft/ood1573_zs_results.json": {
+    "bytes": 14831,
+    "sha256": "603765733cae70f7477f2d55c3461ebbd87187ba5215e1bc673f877c091b979e"
+  },
+  "evidence/craft/sim2real_results.json": {
+    "bytes": 3869,
+    "sha256": "1b390c24f0a3b48b8ae21fd888c529aadc3fcb9a964a2627cf6ea6d63b8e0859"
+  },
+  "evidence/craft/zs_milestone.json": {
+    "bytes": 113984,
+    "sha256": "8db2e66f5824c6bc235e11bbabc59145c90c00fbdb70a4188a916730fd5e14fe"
+  }
+}

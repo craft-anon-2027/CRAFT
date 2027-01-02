@@ -1,0 +1,243 @@
+[
+  {
+    "role": "success",
+    "ctype": "rear-end",
+    "clip": "JDc09Tn1tR8_00",
+    "gt": {
+      "accident_time": 4.25,
+      "center_x": 0.36707928169996673,
+      "center_y": 0.6864386030576322,
+      "x1": 0.34567905043750424,
+      "y1": 0.6550748447977311,
+      "x2": 0.3884795129624292,
+      "y2": 0.717802361317533,
+      "type": "rear-end",
+      "duration": 29.917,
+      "day_time": "day",
+      "weather": "normal"
+    },
+    "craft": {
+      "accident_time": 4.419999999999989,
+      "center_x": 0.3709249971679033,
+      "center_y": 0.6889624985839516,
+      "type": "rear-end"
+    },
+    "craft_raw": {
+      "t_global": null,
+      "t_lens1": null,
+      "t_lens2": null,
+      "box_pre": null,
+      "box_post": null,
+      "pt_iface": null
+    },
+    "single_pass": {
+      "accident_time": 28.7,
+      "center_x": 0.688,
+      "center_y": 0.477,
+      "type": "sideswipe"
+    },
+    "saha_32b": {
+      "accident_time": 6.0,
+      "center_x": 0.406,
+      "center_y": 0.708,
+      "type": "rear-end"
+    },
+    "frames": {
+      "pre12": "rear-end_JDc09Tn1tR8_00_pre12.jpg",
+      "pre03": "rear-end_JDc09Tn1tR8_00_pre03.jpg",
+      "onset": "rear-end_JDc09Tn1tR8_00_onset.jpg",
+      "post06": "rear-end_JDc09Tn1tR8_00_post06.jpg"
+    }
+  },
+  {
+    "role": "success",
+    "ctype": "t-bone",
+    "clip": "1O-y5PmPWdU_00",
+    "gt": {
+      "accident_time": 3.667,
+      "center_x": 0.3397575902839767,
+      "center_y": 0.39971833033582094,
+      "x1": 0.2671353203290646,
+      "y1": 0.2744345815425712,
+      "x2": 0.4123798602388888,
+      "y2": 0.5250020791290707,
+      "type": "t-bone",
+      "duration": 29.967,
+      "day_time": "day",
+      "weather": "normal"
+    },
+    "craft": {
+      "accident_time": 3.7299999999999676,
+      "center_x": 0.33515001925932514,
+      "center_y": 0.40503750481483125,
+      "type": "t-bone"
+    },
+    "craft_raw": {
+      "t_global": null,
+      "t_lens1": null,
+      "t_lens2": null,
+      "box_pre": null,
+      "box_post": null,
+      "pt_iface": null
+    },
+    "single_pass": {
+      "accident_time": 28.7,
+      "center_x": 0.42,
+      "center_y": 0.47,
+      "type": "t-bone"
+    },
+    "saha_32b": {
+      "accident_time": 14.5,
+      "center_x": 0.38,
+      "center_y": 0.65,
+      "type": "t-bone"
+    },
+    "frames": {
+      "pre12": "t-bone_1O-y5PmPWdU_00_pre12.jpg",
+      "pre03": "t-bone_1O-y5PmPWdU_00_pre03.jpg",
+      "onset": "t-bone_1O-y5PmPWdU_00_onset.jpg",
+      "post06": "t-bone_1O-y5PmPWdU_00_post06.jpg"
+    }
+  },
+  {
+    "role": "success",
+    "ctype": "sideswipe",
+    "clip": "SZA0u7rLVL4_00",
+    "gt": {
+      "accident_time": 9.799999999999999,
+      "center_x": 0.35010583024786585,
+      "center_y": 0.376793980593443,
+      "x1": 0.28071124425221167,
+      "y1": 0.28006951498700744,
+      "x2": 0.41950041624352,
+      "y2": 0.47351844619987854,
+      "type": "sideswipe",
+      "duration": 24.166999999999998,
+      "day_time": "day",
+      "weather": "normal"
+    },
+    "craft": {
+      "accident_time": 9.43999999999998,
+      "center_x": 0.35703750009765467,
+      "center_y": 0.36796249943359266,
+      "type": "sideswipe"
+    },
+    "craft_raw": {
+      "t_global": null,
+      "t_lens1": null,
+      "t_lens2": null,
+      "box_pre": null,
+      "box_post": null,
+      "pt_iface": null
+    },
+    "single_pass": {
+      "accident_time": 0.0,
+      "center_x": 0.4,
+      "center_y": 0.3,
+      "type": "sideswipe"
+    },
+    "saha_32b": {
+      "accident_time": 15.0,
+      "center_x": 0.595,
+      "center_y": 0.345,
+      "type": "sideswipe"
+    },
+    "frames": {
+      "pre12": "sideswipe_SZA0u7rLVL4_00_pre12.jpg",
+      "pre03": "sideswipe_SZA0u7rLVL4_00_pre03.jpg",
+      "onset": "sideswipe_SZA0u7rLVL4_00_onset.jpg",
+      "post06": "sideswipe_SZA0u7rLVL4_00_post06.jpg"
+    }
+  },
+  {
+    "role": "success",
+    "ctype": "single",
+    "clip": "xCSV8hDQPDo_00",
+    "gt": {
+      "accident_time": 2.3,
+      "center_x": 0.6774471375958162,
+      "center_y": 0.507421311411817,
+      "x1": 0.64667633405213,
+      "y1": 0.4863500600772315,
+      "x2": 0.7082179411395024,
+      "y2": 0.5284925627464025,
+      "type": "single",
+      "duration": 30.1,
+      "day_time": "night",
+      "weather": "normal"
+    },
+    "craft": {
+      "accident_time": 2.3500000000000005,
+      "center_x": 0.6620750243978007,
+      "center_y": 0.4977374214058592,
+      "type": "single"
+    },
+    "craft_raw": {
+      "t_global": null,
+      "t_lens1": null,
+      "t_lens2": null,
+      "box_pre": null,
+      "box_post": null,
+      "pt_iface": null
+    },
+    "single_pass": {
+      "accident_time": 27.7,
+      "center_x": 0.575,
+      "center_y": 0.5,
+      "type": "rear-end"
+    },
+    "saha_32b": {
+      "accident_time": 0.0,
+      "center_x": 0.5,
+      "center_y": 0.5,
+      "type": "single"
+    },
+    "frames": {
+      "pre12": "single_xCSV8hDQPDo_00_pre12.jpg",
+      "pre03": "single_xCSV8hDQPDo_00_pre03.jpg",
+      "onset": "single_xCSV8hDQPDo_00_onset.jpg",
+      "post06": "single_xCSV8hDQPDo_00_post06.jpg"
+    }
+  },
+  {
+    "role": "failure",
+    "ctype": "t-bone",
+    "clip": "YhXaFioaBfI_00",
+    "gt": {
+      "accident_time": 28.25,
+      "center_x": 0.22845303196046102,
+      "center_y": 0.3726246729934659,
+      "x1": 0.20258497006363366,
+      "y1": 0.3525280304529049,
+      "x2": 0.25432109385728835,
+      "y2": 0.3927213155340269,
+      "type": "t-bone",
+      "duration": 29.917,
+      "day_time": "day",
+      "weather": "normal"
+    },
+    "craft": {
+      "accident_time": 5.069999999999988,
+      "center_x": 0.28939980890556416,
+      "center_y": 0.9580628779832517,
+      "type": "single"
+    },
+    "single_pass": {
+      "accident_time": 0.0,
+      "center_x": 0.733,
+      "center_y": 0.53,
+      "type": "rear-end"
+    },
+    "saha_32b": {
+      "accident_time": 0.0,
+      "center_x": 0.253,
+      "center_y": 0.899,
+      "type": "single"
+    },
+    "frames": {
+      "pre": "failure_YhXaFioaBfI_00_pre.jpg",
+      "gt_onset": "failure_YhXaFioaBfI_00_gt_onset.jpg",
+      "pred_time": "failure_YhXaFioaBfI_00_pred_time.jpg"
+    }
+  }
+]

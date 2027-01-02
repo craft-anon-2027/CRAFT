@@ -1,0 +1,58 @@
+# Unified Single-Loss Answer-Token Cross-Entropy LoRA Adaptation Configuration
+framework: CRAFT
+objective: length_normalized_answer_token_cross_entropy
+
+lora_architecture:
+  rank_r: 16
+  alpha: 32.0                              # scaling factor alpha / r = 2.0
+  dropout: 0.05
+  llm_decoder_layers: 36
+  target_projections:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+  trainable_parameters_millions: 43.6
+  parameter_dtype: float32                 # cast dynamically to bfloat16 activations
+  vision_encoder_frozen: true
+
+systems_optimizations:
+  frozen_vit_eval_no_grad_guard: true      # eliminates 738 -> 0 long-window OOM skips on 24 GB GPU
+  reuse_video_features_cache: true         # encodes shared C2 contact window once per clip
+  inplace_linear_merge_on_load: true       # W' <- W + (alpha / r) * B @ A (zero inference overhead)
+  gradient_checkpointing: true
+  use_reentrant_checkpointing: false
+
+accident_training:
+  epochs: 2
+  optimizer: AdamW
+  learning_rate: 1.0e-4
+  weight_decay: 0.0
+  lr_scheduler: cosine_with_linear_warmup
+  warmup_ratio: 0.03
+  clips_per_optimizer_step: 2
+  max_grad_norm: 1.0
+  seeds: [0, 1, 2]
+  proposal_jitter:
+    lens1_uniform_sec: [-1.80, 1.80]
+    lens2_uniform_sec: [-0.80, 0.80]
+    c2_window_uniform_sec: [-0.50, 0.50]
+    c3_bracket_normal_std_sec: 0.15
+
+hwid12_training:
+  epochs: 2
+  optimizer: AdamW
+  learning_rate: 1.0e-4
+  weight_decay: 0.0
+  warmup_ratio: 0.03
+  gradient_accumulation_clips: 8
+  max_grad_norm: 1.0
+  seeds: [0, 1, 2]
+  probe_weights:
+    operational_definitions: 0.35
+    lexical_names: 0.45
+    incident_family_5way: 0.10
+    kinematic_state_7way: 0.10

@@ -1,0 +1,21 @@
+{
+  "dataset": "HWID12 (Video-Accident-Dataset)",
+  "classes": [
+    "collision_with_motorcycle",
+    "collision_with_stationary_object",
+    "drifting_or_skidding",
+    "fire_or_explosions",
+    "head_on_collision",
+    "negative_samples",
+    "objects_falling",
+    "other_crash",
+    "pedestrian_hit",
+    "rear_collision",
+    "rollover",
+    "side_collision"
+  ],
+  "valid_decodable_clips": 2780,
+  "train_valid_clips": 1948,
+  "test_valid_clips": 832,
+  "split_rule": "Deterministic class-stratified 70/30 split via numpy.random.default_rng(0) over sorted valid .mp4 stems per class (`python -B scripts/hwid.py split --out_dir configs/splits`)."
+}
